@@ -22,7 +22,7 @@ export const profile = {
   githubHandle: 'asifnawaz23',
   linkedin: 'https://www.linkedin.com/in/muhammad-asif-nawaz-',
   linkedinHandle: 'muhammad-asif-nawaz-',
-  photo: '/assets/my-photo.jpg',
+  photo: '/assets/profile-2026.jpg',
 }
 
 export const principles = [
